@@ -1,13 +1,29 @@
-# Restore Udemy Course repository
+# 🛒 Full-Stack E-Commerce Application (ASP.NET Core + Angular)
 
-This is the updated repository for the .Net 7.0, React 18 and React Router 6 version of the course refreshed as at October 2023
+## 📌 Overview
+This project is a full-stack e-commerce web application built using ASP.NET Core and Angular. It demonstrates modern software development practices, including clean architecture, RESTful API design, and scalable frontend integration.
 
-View a demo of this app [here](https://restore.fly.dev).  
+The application allows users to browse products, manage a shopping cart, and interact with a backend system designed for maintainability and performance.
 
-You can see how this app was made by checking out the Udemy course for this here (with discount)
+---
 
-[Udemy course](https://www.udemy.com/course/learn-to-build-an-e-commerce-store-with-dotnet-react-redux/?couponCode=GITHUBRESTORE)
+## 🚀 Tech Stack
 
-If you are looking for the repository for the version of this app created on .Net 6.0 and Angular v12 then this is available here:
+### Backend
+- C#
+- ASP.NET Core Web API
+- Entity Framework Core (Code-First)
+- LINQ
+- Dependency Injection
 
-https://github.com/TryCatchLearn/Restore-v6
+### Frontend
+- Angular
+- TypeScript
+
+### Database
+- SQL Server / SQLite
+
+### Tools & Technologies
+- Git
+- Azure (optional deployment)
+- Swagger (API testing)
